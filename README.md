@@ -1,7 +1,7 @@
 # BREAKTHROUGH 46: 3D-Printed Rocket Grain Optimization
 
 [![License: CC BY-NC-ND 4.0](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-nd/4.0/)
-
+![Rocket](https://img.shields.io/badge/Domain-Rocket-blue) ![Propellant](https://img.shields.io/badge/Domain-Propellant-blue) ![Optimization](https://img.shields.io/badge/Domain-Optimization-blue)
 
 This repository implements the research pipeline for the **BREAKTHROUGH 46: 3D-Printed Rocket Grain Optimization** project, developed by the Runtime-Slayers research group.
 
@@ -38,7 +38,7 @@ graph TD
 
 ## 🔍 Abstract & Research Context
 
-
+--- # PART A: WHAT IS THIS AND WHY DOES IT MATTER? ## 1. The Idea in Plain English Solid rocket propellant **grain geometry** determines the thrust profile — how much force the rocket produces over time. Traditional manufacturing (casting into molds) limits grain shapes to simple geometries: star, wagon wheel, cylindrical. But **3D printing** can create ANY geometry, including complex internal structures impossible to cast. **Your breakthrough**: Use computational optimization (genetic algorithms + CFD) to design **impossible grain geometries** that are only manufacturable via 3D printing, achieving thrust profiles previously unattainable — constant thrust, progressive thrust, pulsed thrust, or any arbitrary thrust curve. ## 2. Why This Matters
 
 ---
 
