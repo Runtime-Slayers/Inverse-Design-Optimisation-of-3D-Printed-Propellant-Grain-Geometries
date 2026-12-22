@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "Inverse-Design-Optimisation-of-3D-Printed-Propellant-Grain-Geometries"
+SPDX-PackageSupplier = "Runtime-Slayers (https://github.com/Runtime-Slayers/Inverse-Design-Optimisation-of-3D-Printed-Propellant-Grain-Geometries)"
+SPDX-PackageDownloadLocation = "https://github.com/Runtime-Slayers/Inverse-Design-Optimisation-of-3D-Printed-Propellant-Grain-Geometries"
+
+[[annotations]]
+path = "**"
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Boddu Saran / Runtime-Slayers"
+SPDX-License-Identifier = "CC-BY-NC-ND-4.0"
